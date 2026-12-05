@@ -15,20 +15,21 @@ Download from [“Release”](https://github.com/Vjfjng/Minecraft-Bedrock-Vanill
 
 # License
 CC BY-NC-SA 4.0 International.
-Some information is from the Minecraft Wiki.
+
+Some information comes from the Minecraft Wiki.
 
 # Other Languages
-- [de](/README/de.md)
-- [es](/README/es.md)
-- [fr](/README/fr.md)
-- [he](/README/he.md)
-- [it](/README/it.md)
-- [ja](/README/ja.md)
-- [ko](/README/ko.md)
-- [nl](/README/nl.md)
-- [pt-br](/README/pt-br.md)
-- [ru](/README/ru.md)
-- [th](/README/th.md)
-- [uk](/README/uk.md)
-- [zh-hans](/README/zh-hans.md)
-- [zh-hant](/README/zh-hant.md)
+- [de / Deutsch](/README/de.md)
+- [es / Español](/README/es.md)
+- [fr / Français](/README/fr.md)
+- [he / עברית](/README/he.md)
+- [it / Italiano](/README/it.md)
+- [ja / 日本語](/README/ja.md)
+- [ko / 한국어](/README/ko.md)
+- [nl / Nederlands](/README/nl.md)
+- [pt-br / Português do Brasil](/README/pt-br.md)
+- [ru / Русский](/README/ru.md)
+- [th / ไทย](/README/th.md)
+- [uk / Українська](/README/uk.md)
+- [zh-hans / 简体中文](/README/zh-hans.md)
+- [zh-hant / 繁體中文](/README/zh-hant.md)
